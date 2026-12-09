@@ -1,0 +1,11 @@
+{"timestamp":"2026-06-23T12:00:06.562938Z","level":"info","event":"::group::Pre Execute","logger":"task","filename":"task_runner.py","lineno":1926}
+{"timestamp":"2026-06-23T12:00:34.836849Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","try_number":1,"dag_id":"fetch_and_store_amazon_books","run_id":"manual__2026-06-23T11:59:53.566938+00:00","task_id":"fetch_book_data","ti_id":"019ef459-e9c1-712f-9bf2-543745179dcc","map_index":-1,"logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-06-23T12:00:34.874746Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag.py","try_number":1,"dag_id":"fetch_and_store_amazon_books","run_id":"manual__2026-06-23T11:59:53.566938+00:00","task_id":"fetch_book_data","ti_id":"019ef459-e9c1-712f-9bf2-543745179dcc","map_index":-1,"logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-23T12:00:37.084158Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-06-23T12:00:37.086338Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-06-23T12:00:37.087949Z","level":"info","event":"Current task name:fetch_book_data","logger":"task.stdout"}
+{"timestamp":"2026-06-23T12:00:37.088697Z","level":"info","event":"Dag name:fetch_and_store_amazon_books","logger":"task.stdout"}
+{"timestamp":"2026-06-23T12:00:37.089577Z","level":"info","event":"::endgroup::","try_number":1,"dag_id":"fetch_and_store_amazon_books","run_id":"manual__2026-06-23T11:59:53.566938+00:00","task_id":"fetch_book_data","ti_id":"019ef459-e9c1-712f-9bf2-543745179dcc","map_index":-1,"logger":"task","filename":"task_runner.py","lineno":1727}
+{"timestamp":"2026-06-23T12:00:37.130405Z","level":"info","event":"🚀 SCRAPER VERSION 2.0 IS RUNNING!","logger":"task.stdout"}
+{"timestamp":"2026-06-23T12:04:02.023151Z","level":"error","event":"Server indicated the task shouldn't be running anymore. Terminating process","detail":{"reason":"not_running","message":"TI is no longer in the running state and task should terminate","current_state":"failed"},"logger":"task"}
+{"timestamp":"2026-06-23T12:04:07.299101Z","level":"error","event":"Task killed!","logger":"task"}
